@@ -11,3 +11,6 @@
 
 ## Ridge Regression
 [Open Ridge Regression Notebook](https://colab.research.google.com/drive/1YD4V5g-TGcZHPSCWzTxG27B_ez_A0HFS)
+
+## Polynomial Regression
+[Open Polynomail Regression Notebook](https://colab.research.google.com/drive/1Cy6c2uN9tD4xyl_RLiyKn7gGufn3_KkA)
