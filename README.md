@@ -5,3 +5,9 @@
 
 ## Linear Regression
 [Open Linear Regression Notebook](https://colab.research.google.com/drive/1y3gQUAbLx_12aS-QQb-d1-eZBJ271fVm)
+
+## Lasso Regression
+[Open Lasso Regression Notebook](https://colab.research.google.com/drive/1f7FTN_KjHWbMRvNRRdAbT7EscPPnb49B)
+
+## Ridge Regression
+[Open Ridge Regression Notebook](https://colab.research.google.com/drive/1YD4V5g-TGcZHPSCWzTxG27B_ez_A0HFS)
