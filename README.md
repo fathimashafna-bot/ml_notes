@@ -14,3 +14,9 @@
 
 ## Polynomial Regression
 [Open Polynomail Regression Notebook](https://colab.research.google.com/drive/1Cy6c2uN9tD4xyl_RLiyKn7gGufn3_KkA)
+
+## Pipeline & Grid_search
+[open notes](https://colab.research.google.com/drive/18uhvjTBcsed-irHJ4exyCQXYgjDs_TCL?usp=sharing)
+
+## Elastic Net Regression
+[open Elastic net regression notebook](https://colab.research.google.com/drive/1sS5_3Jnf0OH_tllASAtPApgyx4kX_kfV?usp=sharing)
