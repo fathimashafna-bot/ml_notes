@@ -78,13 +78,3 @@ Continuously learning, practising, and adding new machine learning concepts and 
 ---
 
 *Learning Machine Learning one concept at a time.* 🚀
-
-
-
-
-
-## Logistic Regression
-[open Logistic Regression notebook](https://colab.research.google.com/drive/1tKBPQCk5zALT0L15Ev3OZCKrm06BIhzR?usp=sharing)
-
-## KNN
-[open notes](https://colab.research.google.com/drive/1J0ovIqMwhS7Mh2FOAv9I_BJTGYMzTAv0)
