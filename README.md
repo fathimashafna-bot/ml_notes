@@ -51,6 +51,12 @@ Learn how KNN makes predictions based on the nearest data points.
 
 🔗 [KNN Notes](https://colab.research.google.com/drive/1J0ovIqMwhS7Mh2FOAv9I_BJTGYMzTAv0)
 
+### 10. Decision Tree
+Understand how tree model does prediction
+
+🔗[Decision Tree Notes](https://colab.research.google.com/drive/1KjcKcgozmpTFL-fJ_ERU5_z4qIXh1vYt)
+
+
 ---
 
 ## 🛠️ Tools & Technologies
