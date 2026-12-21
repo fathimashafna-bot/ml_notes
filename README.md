@@ -56,6 +56,17 @@ Understand how tree model does prediction
 
 🔗[Decision Tree Notes](https://colab.research.google.com/drive/1KjcKcgozmpTFL-fJ_ERU5_z4qIXh1vYt)
 
+### 11. Random Forest
+
+Understand how multiple decision trees work together to make more accurate predictions.
+
+🔗 [Random Forest Notes](https://colab.research.google.com/drive/1i3jCb0I_2w7Om_aQmz8gmUFfQHpyJ9kq?usp=sharing)
+
+### 12. Support Vector Machine (SVM)
+Understand how SVM finds the best decision boundary to separate different classes of data.
+
+🔗 [SVM Notes](https://colab.research.google.com/drive/146SYUEDB1BGg6JKXc-3UIXsL971ZAM1y?usp=sharing)
+
 
 ---
 
