@@ -67,6 +67,12 @@ Understand how SVM finds the best decision boundary to separate different classe
 
 🔗 [SVM Notes](https://colab.research.google.com/drive/146SYUEDB1BGg6JKXc-3UIXsL971ZAM1y?usp=sharing)
 
+### 13. Naive Bayes
+
+Understand how probability is used to classify data based on previously learned patterns.
+
+🔗 [Naive Bayes Notes](https://colab.research.google.com/drive/1Ml2T3RISV966_gIUOKY61Kj9wVoxKO_T?usp=sharing)
+
 
 ---
 
