@@ -73,6 +73,11 @@ Understand how probability is used to classify data based on previously learned 
 
 🔗 [Naive Bayes Notes](https://colab.research.google.com/drive/1Ml2T3RISV966_gIUOKY61Kj9wVoxKO_T?usp=sharing)
 
+### 14. Gradient Boosting
+
+Understand how multiple weak learners work together sequentially to improve prediction accuracy by correcting previous errors.
+
+🔗 [Gradient Boosting Notes](https://colab.research.google.com/drive/1a5OGHxNopIK6W9NEJo-u3wiJVLkMCAIU?usp=sharing)
 
 ---
 
