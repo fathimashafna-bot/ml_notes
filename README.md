@@ -79,7 +79,15 @@ Understand how multiple weak learners work together sequentially to improve pred
 
 🔗 [Gradient Boosting Notes](https://colab.research.google.com/drive/1a5OGHxNopIK6W9NEJo-u3wiJVLkMCAIU?usp=sharing)
 
----
+### 15. AdaBoost (Adaptive Boosting)
+An ensemble learning algorithm that combines weak learners, focusing more on incorrectly predicted samples to improve performance.
+
+🔗 [Notes](https://colab.research.google.com/drive/1W3VO6LhpC2BSpdCE_rn6NEWDhoYDfgzH?usp=sharing)
+
+### 16. XGBoost (Extreme Gradient Boosting)
+An advanced boosting algorithm that builds decision trees sequentially to correct previous errors and improve predictions.
+
+🔗 [Notes](https://colab.research.google.com/drive/1yG3ennre3igMwy0JQnt6OeFTf_mBst4t?usp=sharing)
 
 ## 🛠️ Tools & Technologies
 
