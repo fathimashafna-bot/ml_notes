@@ -89,6 +89,12 @@ An advanced boosting algorithm that builds decision trees sequentially to correc
 
 🔗 [Notes](https://colab.research.google.com/drive/1yG3ennre3igMwy0JQnt6OeFTf_mBst4t?usp=sharing)
 
+### 17. Pickle
+Learned how to save and load trained machine learning models using Python's Pickle module.
+
+[Colab Notebook](https://colab.research.google.com/drive/1rUG_l4XaITazqhJYLFrjIGVxcvXeP7u0?usp=sharing)
+
+
 ## 🛠️ Tools & Technologies
 
 - Python
